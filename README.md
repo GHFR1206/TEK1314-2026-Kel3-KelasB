@@ -1,6 +1,6 @@
 # SOC Engagement: Mengamankan Backend Replika Sistem IoT
 
-Repositori proyek PBL **TEK1314 Keamanan Siber**, D4 Teknologi Rekayasa Komputer, Sekolah Vokasi IPB University, **Kelompok 3 B**.
+Repositori proyek PBL **TEK1314 Keamanan Siber**, **Kelompok 3 B**.
 
 Proyek ini mensimulasikan insiden keamanan siber pada replika backend sistem IoT: aplikasi web monitoring kompetisi robot **RoboRace** berbasis Laravel dan MySQL/MariaDB, dijalankan di Ubuntu Server dengan Nginx sebagai reverse proxy. Seluruh pengujian dilakukan di lab virtual terisolasi, pada replika, dengan data dummy. Tidak ada sistem produksi atau data pengguna yang disentuh.
 
